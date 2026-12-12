@@ -1035,6 +1035,8 @@ a.lk{color:var(--ink);text-decoration:none}a.lk:hover{border-color:var(--ink)}
 @media (max-width:560px){.cx-facts{grid-template-columns:1fr 1fr}.cx-facts div{padding-left:0!important;border-left:0}.cx-facts div:nth-child(n+3){border-top:1px solid var(--line2)}}
 .crumb{box-shadow:none;clip-path:none;border-bottom:0;isolation:isolate}
 .crumb::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--paper);border-bottom:1px solid var(--line);z-index:-1}
+/* keep tall phone screens inside the sticky stage */
+@media (min-width:1024px){.seq-stage{overflow:hidden}.seq-stage figure{display:flex;align-items:center;justify-content:center}.seq-stage img{max-height:min(720px,calc(100vh - var(--top) - 120px));max-width:100%}}
 </style>
 </head>
 <body class="home">
@@ -1337,7 +1339,6 @@ a.lk{color:var(--ink);text-decoration:none}a.lk:hover{border-color:var(--ink)}
     <p class="small">Answers come only from these case studies. Add “+ Scope” on a tile to narrow them.</p>
     <section class="ask-sec ask" id="ask-desk"></section>
     <details class="log" id="log"><summary>Run log</summary><ol><li><span class="t">00.00</span><span class="k">✓</span><span>reading 5 projects, 4 roles, 2 references</span></li><li><span class="t">00.01</span><span class="k">✓</span><span>labelling status: nothing marked shipped that wasn't</span></li><li><span class="t">00.02</span><span class="k">✓</span><span>reader: anyone · time: 5 min</span></li><li><span class="t">00.03</span><span class="k">✓</span><span>board ready · try any tile, or pick who's reading</span></li></ol></details>
-    <p class="small">Scripted for now. A model with an API key can replace the script later without changing the layout.</p>
   </div>
 </aside>
 <script>
